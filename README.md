@@ -2,6 +2,10 @@
 
 Este tutorial irá guiar um iniciante absoluto para configurar um ambiente de desenvolvimento no Ubuntu e rodar o projeto **BackScan**.
 
+## Versão Windows
+
+Se você usa Windows, consulte a documentação alternativa em [README-WINDOWS.md](README-WINDOWS.md).
+
 ---
 
 ## 1. Atualizar o Sistema Operacional
